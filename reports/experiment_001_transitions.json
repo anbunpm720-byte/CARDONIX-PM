@@ -1,0 +1,32 @@
+{
+  "intermediate": {
+    "neighbor_jaccard": 0.9497206703910615,
+    "bonds_lost": 5,
+    "bonds_gained": 4,
+    "affine_corrected_rms": 0.10069429656293165,
+    "box_length_ratios": [
+      1.0954451150103306,
+      0.9128709291752768
+    ]
+  },
+  "strained": {
+    "neighbor_jaccard": 0.8555555555555555,
+    "bonds_lost": 21,
+    "bonds_gained": 5,
+    "affine_corrected_rms": 0.1758582945115082,
+    "box_length_ratios": [
+      1.1999999999999957,
+      0.833333333333333
+    ]
+  },
+  "final": {
+    "neighbor_jaccard": 0.7602040816326531,
+    "bonds_lost": 26,
+    "bonds_gained": 21,
+    "affine_corrected_rms": 0.36762692736818103,
+    "box_length_ratios": [
+      1.1999999999999957,
+      0.833333333333333
+    ]
+  }
+}

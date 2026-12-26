@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "assembly_steps": 1500,
+  "strain_steps": 200,
+  "relax_steps": 500,
+  "nve_steps": 200,
+  "nve_max_relative_energy_deviation": 3.40635345584055e-06,
+  "strain_work": 29.992732564865292,
+  "initial": {
+    "step": 0,
+    "phase": "initial",
+    "strain_work": 0.0,
+    "potential": -67.21232066937111,
+    "kinetic": 8.772400050211987,
+    "total": -58.439920619159125,
+    "psi6": 0.42989833429366286,
+    "coordination": 4.46875,
+    "anisotropy": 0.052954617075270084,
+    "rms_displacement": 0.0,
+    "number_density": 0.7936507936507936,
+    "kinetic_temperature": 0.1370687507845623
+  },
+  "final": {
+    "step": 2200,
+    "phase": "final",
+    "strain_work": 29.992732564865292,
+    "potential": -145.55916405894894,
+    "kinetic": 12.74360127669986,
+    "total": -132.8155627822491,
+    "psi6": 0.6842660032581803,
+    "coordination": 5.3125,
+    "anisotropy": 0.0020552320749483047,
+    "rms_displacement": 0.482083424209049,
+    "number_density": 0.7936507936507967,
+    "kinetic_temperature": 0.1991187699484353
+  }
+}
